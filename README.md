@@ -58,6 +58,12 @@
 </div>
 
 ---
+<p align="center">
+  <a href="https://wakatime.com">
+    <img src="https://wakatime.com/share/@78146f5b-e9bb-416d-beed-9fe1502c6adf/4bd70a4c-bc1c-424f-85e5-e5fbda675c05.svg" alt="WakaTime Stats" />
+  </a>
+</p>
+---
 
 ### 🌐 Connect With Me
 
@@ -76,4 +82,4 @@
   </a>
 
 </div>
-[![WakaTime Stats](https://wakatime.com/share/@78146f5b-e9bb-416d-beed-9fe1502c6adf/4bd70a4c-bc1c-424f-85e5-e5fbda675c05.svg)](https://wakatime.com)
+
